@@ -17,7 +17,7 @@ where:  Uptime is the amount of time the system is operational.
 
 Higher the "A" value is better.
 
-image::https://drive.google.com/file/d/13HlGJIyFx5p31WvIZsWtvXN2BcFHAzYM/view?usp=drive_link[The Nines Availability Table]
+image::https://drive.google.com/file/d/13HlGJIyFx5p31WvIZsWtvXN2BcFHAzYM/view?usp=sharing[The Nines Availability Table]
 
 
 
